@@ -1,0 +1,16 @@
+{
+  "name": "task-manager-ts",
+  "version": "1.0.0",
+  "description": "Mini project to practice TypeScript and GitHub conventions",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
